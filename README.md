@@ -1,85 +1,69 @@
-<h1 align="center">Hi 👋, I'm Art</h1>
-
-<p align="center">
-  Full-stack developer from Belgium. I started coding when I was ten, and since 2020 I teach kids to do the same.
-</p>
-
-<p align="center">
-  <a href="https://vandervennet.art">vandervennet.art</a> ·
-  <a href="https://www.linkedin.com/in/art-van-der-vennet-8a9944267/">LinkedIn</a> ·
-  <a href="mailto:me@vandervennet.art">me@vandervennet.art</a>
-</p>
-
 <p align="center">
   <img src="koi/koi.gif" width="256" alt="My koi" />
 </p>
 
-## About me
+<h1 align="center">Art Van der Vennet</h1>
 
-I was about ten when I started at CodeFever. Every Saturday I went there to learn the basics of coding, and I never really stopped.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Young+Serif&size=24&duration=3000&pause=1000&color=65BF9F&center=true&vCenter=true&width=600&lines=Full-stack+developer;Programming+teacher+at+CodeFever;Builds+accessible+software" />
+    <img src="https://readme-typing-svg.demolab.com?font=Young+Serif&size=24&duration=3000&pause=1000&color=005C3F&center=true&vCenter=true&width=600&lines=Full-stack+developer;Programming+teacher+at+CodeFever;Builds+accessible+software" alt="Full-stack developer. Programming teacher at CodeFever. Builds accessible software." />
+  </picture>
+</p>
 
-In 2020 I moved to the other side of the classroom. I now teach there myself: kids from 7 to 16, who start with drag-and-drop blocks and end up making their own websites and games.
+<br>
 
-After that came a bachelor in Electronics-ICT at Odisee, and after that NWN Software, where I work on Bouwflow, an ERP for construction companies.
+<p align="center">
+  I was about ten when I started at <b>CodeFever</b>. Every Saturday I went there to learn the basics of coding, and I never really stopped. In 2020 I moved to the other side of the classroom. I now teach there myself: kids from 7 to 16, who start with drag-and-drop blocks and end up making their own websites and games.
+</p>
 
-"Full-stack" gets read as half front-end, half back-end. For me it just means I can never sit still on one layer. I like building things from scratch, from the database to the deployment, and I tend to pick a different stack every time. Whether that is curiosity or a lack of discipline, I have not decided.
+<br>
 
-I care about software that is easy to use and accessible, which is how my thesis ended up being about accessibility. I also like passing on what I know, which explains the teaching.
+<p align="center">
+  After that came a bachelor in Electronics-ICT at <b>Odisee</b>, and after that <b>NWN Software</b>, where I work on Bouwflow, an ERP for construction companies.
+</p>
 
-## Projects
+<br>
 
-**[Artui](https://artui.vandervennet.art)** · [code](https://github.com/artvandervennet/artui)<br>
-For my bachelor's thesis I built Artui, a React component library built around developer experience and accessibility. Instead of running a WCAG audit after the fact that nobody reads anyway, Artui surfaces accessibility violations right away, either as TypeScript compile-time errors or as runtime warnings, depending on how strict you want to be. It grew a shadcn-style CLI on top, so you copy components straight into your project instead of installing a package, plus an MCP server that exposes component metadata to AI coding assistants. That way a tool like Claude actually knows a component's props and accessibility rules before it suggests any code. Made under the great mentorship of [Bart Delrue](https://ctrlaltdelrue.be/).
+<p align="center">
+  "Full-stack" gets read as half front-end, half back-end. For me it just means I can never sit still on one layer. I like building things <b>from scratch</b>, from the database to the deployment, and I tend to pick a different stack every time. Whether that is curiosity or a lack of discipline, I have not decided.
+</p>
 
-**[Pakske](https://pakske.vandervennet.art)** · [code](https://github.com/artvandervennet/pakske)<br>
-A wishlist site for family and friends. You make a list and share the link. The people who buy for you tick what they are getting and leave each other notes, and you see none of it. Open source, in Dutch and English, built with Nuxt and SQLite. It runs on a Raspberry Pi at home, next to my portfolio.
+<br>
 
-**[Odyfeed](https://odyfeed.vandervennet.art)** · [code](https://github.com/artvandervennet/odyfeed)<br>
-Odyfeed is my small obsession with Solid Pods, linked data, and ActivityPub. The idea: rewrite the Odyssey as a Twitter-style feed, where every character gets their own Solid Pod and posts get pushed around through ActivityPub, the same way the actual fediverse works. Odysseus posting from Troy, Penelope replying, Poseidon throwing in a jab somewhere along the way. Mostly for fun, but also a good excuse to play with decentralized protocols without it feeling like another dry class project.
+<p align="center">
+  I care about software that is easy to use and <b>accessible</b>. My thesis was about making the tools enforce accessibility, so it does not depend on someone remembering it. I would still like more of it to work that way.
+</p>
 
-**[Gesso](https://github.com/artvandervennet/gesso)**<br>
-The design system behind vandervennet.art. Gesso is the primer painters brush onto a canvas before any colour goes on, and this does the same job for my sites: design tokens, themes in light and dark, and framework-free custom elements. Pakske, Odyfeed and the Artui docs use it too.
+<br>
 
-**[vandervennet.art](https://vandervennet.art)** · [code](https://github.com/artvandervennet/vandervennet.art)<br>
-My portfolio: one page, built with Nuxt and painted with Gesso. It has a guestbook where you can leave a webmention or your Solid WebID.
+<p align="center">
+  Then there is <b>owning your own data</b>: Solid Pods, linked data, ActivityPub. Odyfeed was my way in, and I am still finding out how it all fits together.
+</p>
 
-**[PR Live Folders](https://github.com/artvandervennet/zen-pr-folders)**<br>
-A mod for Zen Browser. It adds pull request folders that you steer with GitHub search queries, and groups stacked pull requests.
+<br>
 
-**[Rabot PD](https://github.com/artvandervennet/rabotpd-frontend)**<br>
-A city game I made with friends, for fun. The criminals go around the school collecting weapons and bombs to get all the money out of the safe. The police have to find and capture them first. Built in the spring of 2025, with Vue and Ionic for the app and NestJS behind it. With [Jelle Fauconnier](https://www.linkedin.com/in/jelle-fauconnier-ba143a268/), [Sander Bockstaele](https://www.linkedin.com/in/sander-bockstaele-06127b283/) and [Robin Leytens](https://www.linkedin.com/in/robin-leytens-644a89379/).
+<p align="center">
+  I like using git efficiently, and I like a clean gitflow even more. At school it got me the nickname <b>"gitmain"</b>, because "git master" is frowned upon these days.
+</p>
 
-**Bobber**<br>
-An app for keeping track of how much alcohol you drink, with a social side: you can see how much your friends had, too. One codebase for the web and Android, built with Ionic, Vue and Capacitor. [Kilian Leroy](https://www.linkedin.com/in/kilian-leroy-a626741a3/) and I came up with the idea together.
+<br>
+<br>
 
-**Dengue early warning**<br>
-A dashboard that visualises dengue data and shows where the trends are heading, so an outbreak can be stopped before it spreads further. I worked on both the front end and the back end. With [Michiel Van de Velde](https://michielvandevelde.com/), Robin Leytens, Jelle Fauconnier, Sander Bockstaele and [Antje Meiresonne](https://www.linkedin.com/in/antje-meiresonne/).
+<h2 align="center">Tech stack</h2>
 
-## How I got here
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,vue,nuxt,react,nodejs,nestjs,laravel,php,sqlite,firebase,html,css,sass,git,raspberrypi&theme=dark&perline=8" />
+    <img src="https://skillicons.dev/icons?i=ts,js,vue,nuxt,react,nodejs,nestjs,laravel,php,sqlite,firebase,html,css,sass,git,raspberrypi&theme=light&perline=8" alt="TypeScript, JavaScript, Vue, Nuxt, React, Node.js, NestJS, Laravel, PHP, SQLite, Firebase, HTML, CSS, Sass, Git and Raspberry Pi" />
+  </picture>
+</p>
 
-| When | What |
-| --- | --- |
-| 2026 – now | **NWN Software.** Full-stack developer. I work on Bouwflow, an ERP for construction companies. |
-| 2026 | **Graduated magna cum laude.** Bachelor in Electronics-ICT. My thesis, on enforcing web accessibility through a React component library, became Artui. |
-| Feb – Apr 2026 | **Internship at In The Pocket.** Ten weeks as a front-end app developer, working with React Native and complex hardware on a project for Daikin. |
-| 2024 | **[Vlaamse Programmeerwedstrijd](https://www.vlaamseprogrammeerwedstrijd.be/2024/).** Fourth place, with an incomplete team. |
-| 2023 | **Started Electronics-ICT at Odisee.** A professional bachelor in software and web development, after Electricity-Electronics in secondary school. |
-| 2022 | **[Ypto hackathon](https://www.ypto.be/hackathon).** Special encouragement prize. I was 16, and we still delivered a decent product. |
-| 2020 – now | **Programming teacher at CodeFever.** I teach kids from 7 to 16. They start with blocks and work their way up to websites and games. |
-| Age 10 | **First lessons at CodeFever.** Every Saturday, learning the basics of coding. |
+<br>
 
-## What I care about
+---
 
-**Accessibility.** My thesis was about making the tools enforce accessibility, so it does not depend on someone remembering it. I would still like more of it to work that way.
-
-**Owning your own data.** Solid Pods, linked data, ActivityPub. Odyfeed was my way in, and I am still finding out how it all fits together.
-
-**A good gitflow.** I like using git efficiently, and I like a clean gitflow even more. At school it got me the nickname "gitmain", because "git master" is frowned upon these days.
-
-## Languages and tools
-
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.cypress.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/6e46ec1fc23b60c8fd0d2f2ff46db82e16dbd75f/icons/cypress.svg" alt="cypress" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://www.electronjs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/electron/electron-original.svg" alt="electron" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" alt="flask" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://ionicframework.com" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/d/d1/Ionic_Logo.svg" alt="ionic" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg" alt="laravel" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-original.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://nuxtjs.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/nuxtjs/nuxtjs-icon.svg" alt="nuxtjs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://quasar.dev/" target="_blank" rel="noreferrer"> <img src="https://cdn.quasar.dev/logo/svg/quasar-logo.svg" alt="quasar" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://symfony.com" target="_blank" rel="noreferrer"> <img src="https://symfony.com/logos/symfony_black_03.svg" alt="symfony" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> <a href="https://vuepress.vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://vuepress.vuejs.org/images/hero.png" alt="vuepress" width="40" height="40"/> </a> <a href="https://vuetifyjs.com/en/" target="_blank" rel="noreferrer"> <img src="https://bestofjs.org/logos/vuetify.svg" alt="vuetify" width="40" height="40"/> </a> </p>
-
-## Contact
-
-Want to talk about accessibility, Solid, or a project of your own? Send me an email at [me@vandervennet.art](mailto:me@vandervennet.art).
+<p align="center">
+  Want to talk about accessibility, Solid, or a project of your own?<br>
+  Send me an email at <a href="mailto:me@vandervennet.art">me@vandervennet.art</a>, or have a look at <a href="https://vandervennet.art">vandervennet.art</a>.
+</p>
